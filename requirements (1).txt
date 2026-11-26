@@ -1,0 +1,9 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+streamlit
+numpy
+pandas
+joblib
+scikit-learn==1.6.1
+sentence-transformers
+tldextract
